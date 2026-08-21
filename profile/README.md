@@ -4,7 +4,7 @@
 
 **Official GitHub organization of Hyundai Motor Group**
 
-[![Website](https://img.shields.io/badge/hyundaimotorgroup.com-blue?style=flat-square&logo=google-chrome&logoColor=white)](https://www.hyundaimotorgroup.com)
+[![Website](https://img.shields.io/badge/hyundaimotorgroup.com-blue?style=flat-square&logo=google-chrome&logoColor=white)](https://www.hyundaimotorgroup.com/en)
 
 <br/>
 
