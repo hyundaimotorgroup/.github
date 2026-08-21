@@ -4,11 +4,11 @@
 
 **Official GitHub organization of Hyundai Motor Group**
 
-[![Website](https://img.shields.io/badge/hyundai.com-blue?style=flat-square&logo=google-chrome&logoColor=white)](https://www.hyundaimotorgroup.com)
+[![Website](https://img.shields.io/badge/hyundaimotorgroup.com-blue?style=flat-square&logo=google-chrome&logoColor=white)](https://www.hyundaimotorgroup.com)
 
 <br/>
 
-![Hyundai Concept Car](https://raw.githubusercontent.com/HyundaiMotorGroup-oss/.github/main/profile/concept-car.png)
+![Hyundai Concept Car](https://raw.githubusercontent.com/hyundaimotorgroup/.github/main/profile/concept-car.png)
 
 </div>
 
@@ -65,6 +65,6 @@ For open source inquiries, please reach out through **GitHub Issues** or visit o
 
 <div align="center">
 
-Built with ❤️ by **Hyundai Motor Group** · [hyundai.com](https://www.hyundai.com)
+Built with ❤️ by **Hyundai Motor Group** · [hyundaimotorgroup.com](https://www.hyundaimotorgroup.com)
 
 </div>
